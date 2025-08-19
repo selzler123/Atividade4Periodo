@@ -1,0 +1,20 @@
+<div class="cardTroco">
+  <h2>Calculadora de troco</h2>
+  <div style="margin-bottom: 1rem">
+    <input [(ngModel)] = "numero1" 
+    class="inputPadrao"
+      type="number"
+      placeholder="Informe o valor pago"
+      style="margin-bottom: 0.5rem"/>
+      <input [(ngModel)] = "numero2" 
+      class="inputPadrao"
+      type="number"
+      placeholder="Informe o preço"/>
+  </div>
+  <button class="botaoPadrao" (click)="calcularTroco()">
+    Somar
+  </button>
+
+  <div *ngIf="resultado !== null" style="margin-top: 1 rem; front-weight: bold">
+    Resultado: {{ resultado }}
+  </div>
